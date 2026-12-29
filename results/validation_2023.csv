@@ -1,0 +1,6 @@
+model,RMSE,MAE,R2
+Baseline: last month,8934.4,2944.4,0.9947
+Baseline: 3-month average,7113.0,2483.6,0.9967
+Random Forest,4734.7,1610.5,0.9985
+XGBoost,4495.0,1558.2,0.9987
+CatBoost,4893.2,1729.3,0.9984

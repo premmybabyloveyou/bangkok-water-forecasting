@@ -1,0 +1,4 @@
+model,RMSE,MAE,R2
+Baseline: last month,7087.5,2430.8,0.9968
+Baseline: 3-month average,7019.3,2287.2,0.9969
+XGBoost,6140.3,1961.2,0.9976
